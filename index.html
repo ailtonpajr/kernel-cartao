@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cartão Digital — Kernel Soluções em TI</title>
+<meta name="claude:search" content="Cartão de visita digital da Kernel Soluções em TI, consultoria de TI de Ailton Paulo de Almeida Júnior. Mostra logo, contatos e botões que abrem WhatsApp, telefone, e-mail e site, além de salvar o contato em vCard e exibir um QR Code da página. Visual escuro com destaque laranja. Também chamado de cartão virtual, cartão NFC ou landing page de contato.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--preto:#0A0A0A;--branco:#F2F2F2;--laranja:#F67107;--cinza:#666;--sup:#141414;--borda:#242424}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--preto);color:var(--branco);font:400 16px/1.55 Inter,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;padding:28px 18px 48px;display:flex;justify-content:center}
+  .card{width:100%;max-width:420px}
+  h1,h2,h3{font-family:'Space Grotesk',Helvetica,Arial,sans-serif;font-weight:700;letter-spacing:-.01em}
+  a{color:inherit;text-decoration:none}
+  .rotulo{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza);font-weight:600}
+  .bloco{margin-top:30px}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="card">
+
+<style>
+  .topo{text-align:center}
+  .chip{width:74px;height:74px;margin:0 auto 18px;display:block}
+  .topo h1{font-size:25px;line-height:1.2}
+  .topo .cargo{color:var(--laranja);font-weight:600;font-size:14px;margin-top:6px}
+  .topo .empresa{font-family:'Space Grotesk',Helvetica,Arial,sans-serif;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--cinza);margin-top:14px}
+  .topo .frase{color:#9a9a9a;font-size:14.5px;margin-top:14px;padding:0 6px}
+</style>
+<section class="topo">
+  <svg class="chip" viewBox="0 0 100 100" role="img" aria-label="Logo Kernel: letra K dentro de um chip">
+    <g stroke="#F67107" stroke-width="4" stroke-linecap="round">
+      <path d="M30 10v10M50 10v10M70 10v10M30 80v10M50 80v10M70 80v10"/>
+      <path d="M10 30h10M10 50h10M10 70h10M80 30h10M80 50h10M80 70h10"/>
+    </g>
+    <rect x="20" y="20" width="60" height="60" rx="10" fill="none" stroke="#F2F2F2" stroke-width="4"/>
+    <g stroke="#F67107" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M40 35v30M40 50l17-15M40 50l17 15"/>
+    </g>
+  </svg>
+  <h1>Ailton Paulo de Almeida Júnior</h1>
+  <p class="cargo">Consultor e Gestor de TI</p>
+  <p class="empresa">Kernel Soluções em TI</p>
+  <p class="frase">Tecnologia explicada sem jargão, para a sua empresa decidir com segurança.</p>
+</section>
+
+<style>
+  .acoes{display:grid;gap:10px;margin-top:28px}
+  .btn{display:flex;align-items:center;gap:13px;background:var(--sup);border:1px solid var(--borda);border-radius:13px;padding:14px 16px;transition:border-color .15s,background .15s;cursor:pointer;width:100%;text-align:left;font:inherit;color:inherit}
+  .btn:hover,.btn:focus-visible{border-color:var(--laranja);background:#191919}
+  .btn svg{flex:0 0 20px;width:20px;height:20px;stroke:var(--laranja);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .btn .t{font-weight:600;font-size:14.5px}
+  .btn .s{display:block;font-weight:400;font-size:12.5px;color:var(--cinza);margin-top:1px}
+  .btn.destaque{background:var(--laranja);border-color:var(--laranja);color:#0A0A0A}
+  .btn.destaque:hover{background:#ff7f17;border-color:#ff7f17}
+  .btn.destaque svg{stroke:#0A0A0A}
+  .btn.destaque .s{color:#3d1d00}
+  #vcard-painel{border:1px solid var(--borda);border-radius:13px;padding:16px}
+  .aviso{font-size:12.5px;color:var(--cinza);line-height:1.6}
+  .aviso code{color:#b9b9b9}
+  #vcard-texto{margin:12px 0;font:400 11.5px/1.6 ui-monospace,Menlo,Consolas,monospace;color:#b9b9b9;white-space:pre-wrap;word-break:break-word;background:#0f0f0f;border-radius:9px;padding:12px}
+  #vcard-painel .copiar{margin-top:0}
+</style>
+<section class="acoes">
+  <a class="btn destaque" href="https://wa.me/5562992490951?text=Ol%C3%A1%2C%20Ailton!%20Quero%20agendar%20o%20diagn%C3%B3stico%20de%20TI%20gratuito%20de%2030%20minutos." target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1 3.2 2 2 0 0 1 3 1h4a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 8.9a16 16 0 0 0 6 6l1.3-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7A2 2 0 0 1 21 15z"/></svg>
+    <span><span class="t">Agendar diagnóstico gratuito</span><span class="s">30 min, online, sem compromisso</span></span>
+  </a>
+  <a class="btn" href="https://wa.me/5562992490951" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.9-.9L3 20.5l1.5-4.4A8.4 8.4 0 0 1 12.5 3 8.4 8.4 0 0 1 21 11.5z"/></svg>
+    <span><span class="t">WhatsApp</span><span class="s">(62) 99249-0951</span></span>
+  </a>
+  <a class="btn" href="tel:+5562992490951">
+    <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1 3.2 2 2 0 0 1 3 1h4a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 8.9a16 16 0 0 0 6 6l1.3-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7A2 2 0 0 1 21 15z"/></svg>
+    <span><span class="t">Ligar</span><span class="s">+55 62 99249-0951</span></span>
+  </a>
+  <a class="btn" href="mailto:ailton@kernelsolucoes.tec.br">
+    <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+    <span><span class="t">E-mail</span><span class="s">ailton@kernelsolucoes.tec.br</span></span>
+  </a>
+  <a class="btn" href="https://kernelsolucoes.tec.br" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a16 16 0 0 1 0 18 16 16 0 0 1 0-18z"/></svg>
+    <span><span class="t">Site</span><span class="s">kernelsolucoes.tec.br</span></span>
+  </a>
+  <a class="btn" id="btn-vcard" href="#" download="ailton-kernel.vcf">
+    <svg viewBox="0 0 24 24"><path d="M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16l7-3.5z"/><path d="M9 8h6"/></svg>
+    <span><span class="t">Salvar contato</span><span class="s" id="vcard-status">Adiciona na agenda do celular</span></span>
+  </a>
+  <div id="vcard-painel" hidden>
+    <p class="aviso">O download fica bloqueado aqui dentro do Claude. Hospedada no seu domínio, a página baixa o arquivo <code>.vcf</code> normalmente. Este é o conteúdo dele:</p>
+    <pre id="vcard-texto"></pre>
+    <button class="copiar" id="btn-copiar-vcard">Copiar conteúdo do vCard</button>
+  </div>
+</section>
+
+<style>
+  .servicos{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .servicos span{border:1px solid var(--borda);border-radius:999px;padding:7px 13px;font-size:12.5px;color:#b9b9b9}
+</style>
+<section class="bloco">
+  <p class="rotulo">O que eu faço</p>
+  <div class="servicos">
+    <span>Consultoria e Gestão de TI</span>
+    <span>Segurança da Informação</span>
+    <span>Soluções Inteligentes</span>
+    <span>Suporte Técnico</span>
+  </div>
+</section>
+
+<style>
+  .horarios{margin-top:12px;border:1px solid var(--borda);border-radius:13px;overflow:hidden}
+  .horarios div{display:flex;justify-content:space-between;padding:12px 16px;font-size:14px}
+  .horarios div+div{border-top:1px solid var(--borda)}
+  .horarios .dia{color:#b9b9b9}
+  .horarios .hora{font-weight:600;font-family:'Space Grotesk',Helvetica,Arial,sans-serif}
+</style>
+<section class="bloco">
+  <p class="rotulo">Atendimento</p>
+  <div class="horarios">
+    <div><span class="dia">Segunda a sexta</span><span class="hora">18h — 20h</span></div>
+    <div><span class="dia">Sábado</span><span class="hora">8h — 12h</span></div>
+  </div>
+</section>
+
+<style>
+  .qr{margin-top:12px;border:1px solid var(--borda);border-radius:13px;padding:20px;text-align:center}
+  .qr canvas{width:168px;height:168px;background:#F2F2F2;border-radius:9px;padding:9px;display:block;margin:0 auto}
+  .qr p{font-size:12.5px;color:var(--cinza);margin-top:13px}
+  .copiar{margin-top:13px;background:none;border:1px solid var(--borda);border-radius:999px;color:#b9b9b9;font:600 12.5px Inter,Arial,sans-serif;padding:8px 16px;cursor:pointer}
+  .copiar:hover{border-color:var(--laranja);color:var(--branco)}
+</style>
+<section class="bloco qr">
+  <p class="rotulo" style="margin-bottom:14px">Compartilhar este cartão</p>
+  <canvas id="qr" width="340" height="340" aria-label="QR Code desta página"></canvas>
+  <p id="qr-url"></p>
+  <button class="copiar" id="btn-copiar">Copiar link</button>
+</section>
+
+<style>
+  footer{margin-top:34px;text-align:center;font-size:11.5px;color:#4a4a4a;line-height:1.7}
+</style>
+<footer>
+  KERNEL SOLUÇÕES EM TI<br>
+  CNPJ sob gestão de Ailton P. de Almeida Jr. · Goiânia/GO
+</footer>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrious/4.0.2/qrious.min.js"></script>
+<script>
+// --- 1. Dados do contato em vCard 3.0 (formato que iPhone e Android leem) ---
+const vcard = [
+  'BEGIN:VCARD',
+  'VERSION:3.0',
+  'N:Almeida Júnior;Ailton Paulo de;;;',
+  'FN:Ailton Paulo de Almeida Júnior',
+  'ORG:Kernel Soluções em TI',
+  'TITLE:Consultor e Gestor de TI',
+  'TEL;TYPE=CELL,VOICE:+5562992490951',
+  'EMAIL;TYPE=INTERNET,WORK:ailton@kernelsolucoes.tec.br',
+  'URL:https://kernelsolucoes.tec.br',
+  'NOTE:Consultoria e Gestão de TI, Segurança da Informação, Soluções Inteligentes e Suporte Técnico.',
+  'END:VCARD'
+].join('\r\n');
+
+// Transforma o texto em arquivo na memória e aponta o botão para ele
+const btnVcard = document.getElementById('btn-vcard');
+try {
+  const blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8' });
+  btnVcard.href = URL.createObjectURL(blob);
+} catch (e) {
+  btnVcard.href = 'data:text/vcard;charset=utf-8,' + encodeURIComponent(vcard);
+}
+
+// Dentro do visualizador do Claude, downloads são bloqueados.
+// Nesse caso mostramos o conteúdo do vCard para copiar.
+// Hospedado no seu domínio, nada disso roda e o link acima baixa o arquivo.
+if (window.claude) {
+  const painel = document.getElementById('vcard-painel');
+  btnVcard.addEventListener('click', (ev) => {
+    ev.preventDefault();
+    painel.hidden = !painel.hidden;
+    document.getElementById('vcard-texto').textContent = vcard;
+  });
+  document.getElementById('btn-copiar-vcard').addEventListener('click', async (ev) => {
+    const b = ev.currentTarget;
+    try {
+      await navigator.clipboard.writeText(vcard);
+      b.textContent = 'Copiado';
+    } catch (e) {
+      b.textContent = 'Selecione o texto acima';
+    }
+    setTimeout(() => { b.textContent = 'Copiar conteúdo do vCard'; }, 2500);
+  });
+}
+
+// --- 2. QR Code apontando para o endereço desta página ---
+const url = location.origin + location.pathname;
+document.getElementById('qr-url').textContent = url.replace(/^https?:\/\//, '');
+new QRious({
+  element: document.getElementById('qr'),
+  value: url,
+  size: 340,
+  background: '#F2F2F2',
+  foreground: '#0A0A0A',
+  level: 'M'
+});
+
+// --- 3. Copiar o link ---
+const btnCopiar = document.getElementById('btn-copiar');
+btnCopiar.addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(url);
+    btnCopiar.textContent = 'Link copiado';
+  } catch (e) {
+    btnCopiar.textContent = url;
+  }
+  setTimeout(() => { btnCopiar.textContent = 'Copiar link'; }, 2500);
+});
+</script>
+</body>
+</html>
